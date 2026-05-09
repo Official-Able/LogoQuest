@@ -65,7 +65,7 @@ fun AuthScreen(
                 )
 
                 Text(
-                    text = if (isLogin) "Sign in to continue your quest" else "Join the arena of Scripture knowledge",
+                    text = if (isLogin) "Sign in to continue your quest" else "Join the arena of deep Scripture knowledge",
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
