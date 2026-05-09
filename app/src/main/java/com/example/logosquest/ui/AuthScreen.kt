@@ -59,7 +59,7 @@ fun AuthScreen(
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 Text(
-                    text = if (isLogin) "Hello, Welcome Back" else "Create Account",
+                    text = if (isLogin) "Hello, Welcome Back" else "Create an Account",
                     style = MaterialTheme.typography.displaySmall,
                     color = MaterialTheme.colorScheme.primary
                 )
